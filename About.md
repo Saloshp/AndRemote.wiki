@@ -69,18 +69,20 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 ###The application 
 * Entering the application will display a menu of options:
 
-** Launch Remote Device:
-        *Device #1 (Sending signal to a device is password protected) * On signal
-										    - Off signal
+**Launch Remote Device:**
+Select Device:
+* Device #1  - Send On / Off signal (Sending signal to a device is password protected).
+* Device #2  - Send On / Off signal (Sending signal to a device is password protected).
 
-			Device #2 (Sending signal to a device is password protected - On signal
-									            - Off signal	
+**Launch Profile:**
+* Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
+* Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
-Launch Profile - Profile #1 - Profile contains one or multiple devices to remote (Password Protected)
+**Add Device **
+Adding device menu (contains Delete device).
 
-Add Device (contains Delete device)	-	Adding device
-Add Profile (contains Delete profile)	-	Adding profile
-
+**Add Profile**
+Adding profile menu (contains Delete profile).
 ## Evaluation & Plans
 * Gathering all tools and needed information for the project
 * Performing costumer research simultaneously for product improvement
