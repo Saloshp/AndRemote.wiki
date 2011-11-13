@@ -76,6 +76,8 @@ Select Device:<br />
 * Device #2  - Send On / Off signal (Sending signal to a device is password protected).
 
 **Launch Profile:**<br />
+Select Profile to launch:<br />
+
 * Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
 * Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
