@@ -1,5 +1,7 @@
 Welcome to the AndRemote Wiki!
 
+![Project_AndRemote](https://github.com/downloads/jce-il/test/AndRemote.jpg)
+
 # Project Vision
 Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
 
