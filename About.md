@@ -17,7 +17,7 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 * [AndRemote SOW]
 * [[AndRemote Presentation]]
 
-## Project Team
+## Project Team Members
 * Salo Shpiegelman
 * Guy Levy
 * Amir Binyamin
