@@ -69,7 +69,8 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 ###The application 
 * Entering the application will display a menu of options:
 
-Launch Remote Device - Device #1 (Sending signal to a device is password protected) - On signal
+** Launch Remote Device:
+        *Device #1 (Sending signal to a device is password protected) * On signal
 										    - Off signal
 
 			Device #2 (Sending signal to a device is password protected - On signal
