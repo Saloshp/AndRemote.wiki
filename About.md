@@ -66,7 +66,10 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 * Interpreter - Sending a unique signal (called WORD) to the Relay Switch for turning on / off devices.
 
 
-### _**The Application:**_
+### **The Application:**
+
+***
+
 * Entering the application will display a menu of options:
 
 **Launch Remote Device:**<br />
