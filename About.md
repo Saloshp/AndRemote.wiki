@@ -81,11 +81,14 @@ Select Profile to launch:<br />
 * Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
 * Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
-**Add Device **
-Adding device menu (contains Delete device).
+**Add Device:**<br />
 
-**Add Profile**
-Adding profile menu (contains Delete profile).
+* Adding device menu (contains Delete device).
+
+**Add Profile**<br />
+
+* Adding profile menu (contains Delete profile).
+
 ## Evaluation & Plans
 * Gathering all tools and needed information for the project
 * Performing costumer research simultaneously for product improvement
