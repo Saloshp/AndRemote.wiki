@@ -69,12 +69,12 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 ###The application 
 * Entering the application will display a menu of options:
 
-**Launch Remote Device:**
-Select Device:
+**Launch Remote Device:**<br />
+Select Device:<br />
 * Device #1  - Send On / Off signal (Sending signal to a device is password protected).
 * Device #2  - Send On / Off signal (Sending signal to a device is password protected).
 
-**Launch Profile:**
+**Launch Profile:**<br />
 * Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
 * Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
