@@ -20,7 +20,7 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 * [AndRemote Presentation](https://github.com/downloads/Saloshp/AndRemote/AndRemote.pptx)
 
 ## Project Team Members
-* Salo Shpiegelman
+* [Salo Shpigelman](http://www.facebook.com/salo.shp)
 * Guy Levy
 * Amir Binyamin
 
