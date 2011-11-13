@@ -1,6 +1,6 @@
 Welcome to the AndRemote wiki!
 
 ## **Team Members**
-Salo Shpeigelman
-Guy Levy
-Amir Binyamin
+1. Salo Shpigelman
+2. Guy Levy
+3. Amir Binyamin
