@@ -69,14 +69,14 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 ###The application 
 * Entering the application will display a menu of options:
 
-Launch Remote Device		-	Device #1 (Sending signal to a device is password protected)	-	On signal
-												-	Off signal
+Launch Remote Device - Device #1 (Sending signal to a device is password protected) - On signal
+										    - Off signal
 
-					Device #2 (Sending signal to a device is password protected	-	On signal
-												-	Off signal	
+			Device #2 (Sending signal to a device is password protected - On signal
+									            - Off signal	
 
-Launch Profile			- 	Profile #1 - Profile contains one or multiple devices to remote (Password Protected)
-	
+Launch Profile - Profile #1 - Profile contains one or multiple devices to remote (Password Protected)
+
 Add Device (contains Delete device)	-	Adding device
 Add Profile (contains Delete profile)	-	Adding profile
 
@@ -101,4 +101,4 @@ Add Profile (contains Delete profile)	-	Adding profile
 * Team members will work rapidly, and will free the amount of time needed for finishing he project
 * Every team member will know exactly what he need to do & he will have every relevant information for working effectively
 * Data and information will be gathered and sorted by all team members efficiently and effectively
-* Collecting market and user opinions + investigating for NON-Functional Requirements
+* Collecting market and user opinions + investigating for Non-Functional Requirements
