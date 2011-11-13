@@ -68,7 +68,7 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 
 ### **The Application:**
 ***
-* Entering the application will display a menu of options:
+<br />Entering the application will display a menu of options:<br />
 
 **Launch Remote Device:**<br />
 Select Device:<br />
