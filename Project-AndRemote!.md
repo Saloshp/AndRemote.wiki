@@ -71,6 +71,7 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 ### **The Application:**
 ***
 ![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Flow%20chart.png)
+<br />
 **Entering the application will display a menu of options:**<br />
 
 **Launch Remote Device:**<br />
