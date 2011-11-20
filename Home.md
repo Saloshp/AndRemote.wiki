@@ -13,7 +13,7 @@ Yes, you can have it - AndRemote will grant you with all of the above, in a way 
 Electrical device you want<br />
 to turn on /off , and when you want to do it, so that you will never be unprepared in time again!<br />
 <br />
-<center> AndRemote - Making your Home more sophisticated!</center>
+<center> ##" AndRemote - Making your Home more sophisticated ! "</center>
 
 
 # [[AndRemote - The Project]]
