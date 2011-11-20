@@ -1,4 +1,4 @@
-<center>![Project](https://github.com/downloads/nirtu/Money_Talks/MoneyLogoSmall.png)</center>
+<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
 # [[AndRemote - The Project]]
 ***
 * **[[Course Schedule]]**
