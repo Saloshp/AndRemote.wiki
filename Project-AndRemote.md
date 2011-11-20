@@ -19,7 +19,6 @@ You can control it when you want, you can remote it wherever you are - AndRemote
 * [AndRemote Presentation](https://github.com/downloads/Saloshp/AndRemote/AndRemote.pptx)
 * [AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.docx)
 * [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.docx)
-* [Tech Experience](Tech%20Experience%20+%20Infrastructure%20+%20Performences.docx)
 
 ## Project Team Members
 * [Salo Shpigelman](http://www.facebook.com/salo.shp)
