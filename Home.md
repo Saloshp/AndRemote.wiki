@@ -1,6 +1,6 @@
 Welcome to the AndRemote Wiki!
 <center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
-# AndRemote &nbsp;&nbsp;&nbsp; The Vision
+# AndRemote &nbsp; The Vision
 ***
 Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
 
@@ -15,7 +15,7 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 ### <center> ![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)</center>
 
 
-# AndRemote - Project Stages
+# AndRemote &nbsp; Project Stages
 ***
 * **[Phase 0 : AndRemote Proposal](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Proposal.pptx)**
 * **[Phase 1 : AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.pdf)**
