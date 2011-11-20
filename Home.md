@@ -12,7 +12,8 @@ Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
 Yes, you can have it - AndRemote will grant you with all of the above, in a way that you can control & choose which
 Electrical device you want<br />
 to turn on /off , and when you want to do it, so that you will never be unprepared in time again!<br />
-</center> AndRemote - Making your Home more sophisticated!</center>
+<br />
+<center> AndRemote - Making your Home more sophisticated!</center>
 
 
 # [[AndRemote - The Project]]
