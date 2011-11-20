@@ -9,7 +9,7 @@ Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
 * If I only could heat or cool the house while I'm out, so I can crash home with guests and feel good exactly when we enter.
 * If I only had the option to turn on / off whatever I choose and to do it the smart way
 
-Yes, you can have it - the AndRemote will grant you with all of the above, in a way that you can control & choose which
+Yes, you can have it - AndRemote will grant you with all of the above, in a way that you can control & choose which
 Electrical device you want to turn on /off , and when you want to do it, so that you will never be unprepared in time again!
 You can control it when you want, you can remote it wherever you are - AndRemote !
 
