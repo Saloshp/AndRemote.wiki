@@ -5,9 +5,9 @@ Welcome to the AndRemote Inception!
 
 
 ## Project Team Members
-* [Salo Shpigelman](http://www.facebook.com/salo.shp)
-* Guy Levy
-* Amir Binyamin
+* [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
+* Mr. Guy Levy
+* Mr. Amir Binyamin
 
 ## Group Values
 * We are all committed to think about the costumer benefits and satisfaction first.
