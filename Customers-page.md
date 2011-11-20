@@ -7,3 +7,6 @@ Welcome to the AndRemote Customers Page!
 * Mr. Isaac Razi
 * Mrs. Mor Amedi
 * Mrs. Tzlelponit Itzhak
+
+## Customers Representative:
+* Salo Shpeigelman
