@@ -15,7 +15,9 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 ### <center> ![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen.png)</center>
 
 
-# [[AndRemote - The Project]]
+# AndRemote - Project Stages
 ***
+
+
 * **[[Course Schedule]]**
 * **[[Meetings]]**
