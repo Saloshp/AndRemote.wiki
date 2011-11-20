@@ -13,7 +13,7 @@ Yes, you can have it - AndRemote will grant you with all of the above, in a way 
 Electrical device you want<br />
 to turn on /off , and when you want to do it, so that you will never be unprepared in time again!<br />
 <br />
-### <center> https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen.png </center>
+### <center> (https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen.png) </center>
 
 
 # [[AndRemote - The Project]]
