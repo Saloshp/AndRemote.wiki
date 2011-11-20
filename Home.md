@@ -23,5 +23,12 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 * **[Phase 3 : AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)**
 * **Phase 4 : AndRemote SDS**
 
+## AndRemote - Project Documentation
+* [AndRemote Proposal](https://github.com/downloads/Saloshp/AndRemote/AndRemote.pptx)
+* [AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.docx)
+* [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)
+
+
+
 * **[[Course Schedule]]**
 * **[[Meetings]]**
