@@ -10,3 +10,5 @@ Welcome to the AndRemote Customers Page!
 
 ## Customers Representative:
 * [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
+
+## Customers Remarks:
