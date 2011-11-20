@@ -9,4 +9,4 @@ Welcome to the AndRemote Customers Page!
 * Mrs. Tzlelponit Itzhak
 
 ## Customers Representative:
-* Salo Shpeigelman
+* [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
