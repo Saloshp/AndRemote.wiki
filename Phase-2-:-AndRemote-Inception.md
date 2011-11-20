@@ -2,24 +2,6 @@ Welcome to the AndRemote Inception!
 
 <center>![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
 
-# Project Vision
-Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
-
-* If I only had someone that will turn on the Boiler, so I will have hot water.
-* If I only had someone that will remind me to turn the Boiler off when I'm done, so I won't have to pay tremendous electricity bills.
-* If I only could heat or cool the house while I'm out, so I can crash home with guests and feel good exactly when we enter.
-* If I only had the option to turn on / off whatever I choose and to do it the smart way
-
-Yes, you can have it - the AndRemote will grant you with all of the above, in a way that you can control & choose which
-Electrical device you want to turn on /off , and when you want to do it, so that you will never be unprepared in time again!
-You can control it when you want, you can remote it wherever you are - AndRemote !
-
-
-## Project Documents
-* [AndRemote Presentation](https://github.com/downloads/Saloshp/AndRemote/AndRemote.pptx)
-* [AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.docx)
-* [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)
-
 ## Project Team Members
 * [Salo Shpigelman](http://www.facebook.com/salo.shp)
 * Guy Levy
