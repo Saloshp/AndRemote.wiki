@@ -32,6 +32,6 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 
 ## AndRemote - Project Miscellaneous
 ***
-* **[[Customers]]**
+* **[[Customers Page]]**
 * **[[Team Progress]]**
 * **[[Meetings]]**
