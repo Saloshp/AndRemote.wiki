@@ -17,6 +17,10 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 
 # AndRemote - Project Stages
 ***
+* **[[Phase 0 : AndRemote Presentation]]**
+* **[[Phase 1 : AndRemote SOW]]**
+* **[[Phase 2 : AndRemote Inception]]**
+* **[[Phase 2 : AndRemote SRS]]**
 
 
 * **[[Course Schedule]]**
