@@ -3,6 +3,3 @@
 ***
 * **[[Course Schedule]]**
 * **[[Meetings]]**
-
-
-# h1
