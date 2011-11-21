@@ -1,6 +1,6 @@
-[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
+[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)&lt;br /&gt;
 Welcome to the AndRemote Customers Page!
-<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
+&lt;center&gt;![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)&lt;/center&gt;
 # AndRemote - Customers Page
 ## Our Customers:
 * Mr. Yuri Polonskiy
@@ -15,6 +15,7 @@ Welcome to the AndRemote Customers Page!
 ## Customers Remarks:
 ## **[[Customers Remarks, Date : 20/11/11]]**
 
+
 ##Action That has Been taken to minimize Risks:
 ***
-* [Team Effort 1 | Date:20/11/11](https://github.com/downloads/Saloshp/AndRemote/Tech%20Experience%20+%20Infrastructure%20+%)
+* **[Team Effort 1 | Date:20/11/11](https://github.com/downloads/Saloshp/AndRemote/Tech%20Experience%20+%20Infrastructure%20+%)**
