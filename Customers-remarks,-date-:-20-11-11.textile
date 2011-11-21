@@ -1,4 +1,5 @@
 "Back To Home Page":https://github.com/Saloshp/AndRemote/wiki
+"Back To Customers Page":https://github.com/Saloshp/AndRemote/wiki/Customers-page
 
 **Customers Remark Table**
 
