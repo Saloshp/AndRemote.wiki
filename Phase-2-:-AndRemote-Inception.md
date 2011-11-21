@@ -1,4 +1,4 @@
-[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)
+[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
 Welcome to the AndRemote Inception!
 
 ![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)
@@ -15,12 +15,12 @@ Welcome to the AndRemote Inception!
 * We are committed to finish the project on time.
 * We are committed to work as a team, so each and every one of us will benefit from this project.
 * We will form a strong friendship between the team members.
-* Knowledge, Information &amp;amp; Time spending will be Equally divided between the team members.
+* Knowledge, Information &amp;amp;amp; Time spending will be Equally divided between the team members.
 * We are committed to enjoy creating the product, so we can express the best of our creative minds.
 
 ## Potential Customers
 * This product referring to every man and woman that would like to control their electrical devices at home in a way
-   that will save them time &amp;amp; money and will give them the convenience &amp;amp; comfort they wanted
+   that will save them time &amp;amp;amp; money and will give them the convenience &amp;amp;amp; comfort they wanted
 
 ## Communication methods, Tools and Platforms
 * The team will communicate via Skype for synchronizing data between team members and solving developing issues.
@@ -28,11 +28,11 @@ Welcome to the AndRemote Inception!
 * Unofficial Meeting between team members will be done whenever one team member needs an assistance from another.
 * The team will develop on Android virtual machine platform 
 * Once a significant progress is achieved the program will be tested on a real android device
-* All tools &amp;amp; information will be installed and updated to every team member equally so the work will be highly effective
+* All tools &amp;amp;amp; information will be installed and updated to every team member equally so the work will be highly effective
 
 
 ## Developing method
-* The team as a single unit will work with &amp;#39;Agile&amp;#39; method of team developing
+* The team as a single unit will work with &amp;amp;#39;Agile&amp;amp;#39; method of team developing
 * In the first  / second week the team will install all needed tools and will synchronize all details and information
 * During the first two weeks the team will gather any piece of information and knowledge that is relevant for the success of the project
 
@@ -44,7 +44,7 @@ Welcome to the AndRemote Inception!
 * **JavaScript for android**
 * **Adobe Flash Builder for android**
 * **C++**
-* **Android API &amp;#39;s**
+* **Android API &amp;amp;#39;s**
 
 ###**Main Components**
 * Security - secure access for activating / deactivating electrical devices
@@ -56,38 +56,38 @@ Welcome to the AndRemote Inception!
 ### **The Application:**
 ***
 ![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Flow%20chart.png)
-&amp;lt;br /&amp;gt;
-**Entering the application will display a menu of options:**&amp;lt;br /&amp;gt;
+&amp;amp;lt;br /&amp;amp;gt;
+**Entering the application will display a menu of options:**&amp;amp;lt;br /&amp;amp;gt;
 
-**Launch Remote Device:**&amp;lt;br /&amp;gt;
-Select Device:&amp;lt;br /&amp;gt;
+**Launch Remote Device:**&amp;amp;lt;br /&amp;amp;gt;
+Select Device:&amp;amp;lt;br /&amp;amp;gt;
 
 * Device #1  - Send On / Off signal (Sending signal to a device is password protected).
 * Device #2  - Send On / Off signal (Sending signal to a device is password protected).
 
-**Launch Profile:**&amp;lt;br /&amp;gt;
-Select Profile to launch:&amp;lt;br /&amp;gt;
+**Launch Profile:**&amp;amp;lt;br /&amp;amp;gt;
+Select Profile to launch:&amp;amp;lt;br /&amp;amp;gt;
 
 * Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
 * Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
-**Add Device:**&amp;lt;br /&amp;gt;
+**Add Device:**&amp;amp;lt;br /&amp;amp;gt;
 
 * Adding device menu (contains Delete device).
 
-**Add Profile**&amp;lt;br /&amp;gt;
+**Add Profile**&amp;amp;lt;br /&amp;amp;gt;
 
 * Adding profile menu (contains Delete profile).
 
-## Evaluation &amp;amp; Plans
+## Evaluation &amp;amp;amp; Plans
 * Gathering all tools and needed information for the project
 * Performing costumer research simultaneously for product improvement
 * Designing an Agile working cycle
-* Every cycle will include massive developing &amp;amp; learning
+* Every cycle will include massive developing &amp;amp;amp; learning
 * In the end of every cycle, problems will be raised and solved, and Reassessments will be made (Analyzing situation)
-* Analyzing &amp;amp; checking if the product answers all user needs. 
+* Analyzing &amp;amp;amp; checking if the product answers all user needs. 
 * Starting another Agile cycle !
-* Completing the project on time, for QA &amp;amp; QC testing.
+* Completing the project on time, for QA &amp;amp;amp; QC testing.
 
 ## Risk Management
 ### **Risks**
@@ -98,6 +98,6 @@ Select Profile to launch:&amp;lt;br /&amp;gt;
 
 ### **Dealing with risks**
 * Team members will work rapidly, and will free the amount of time needed for finishing he project
-* Every team member will know exactly what he need to do &amp;amp; he will have every relevant information for working effectively
+* Every team member will know exactly what he need to do &amp;amp;amp; he will have every relevant information for working effectively
 * Data and information will be gathered and sorted by all team members efficiently and effectively
 * Collecting market and user opinions + investigating for Non-Functional Requirements
