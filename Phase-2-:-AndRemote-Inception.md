@@ -1,8 +1,8 @@
 [Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
 Welcome to the AndRemote Inception!
 
-![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)
-### ![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)
+<center>![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
+<center>![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)</center>
 
 ## Project Team Members
 * [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
