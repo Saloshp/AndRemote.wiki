@@ -12,4 +12,4 @@ Welcome to the AndRemote Customers Page!
 * [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
 
 ## Customers Remarks:
-* Customers Remarks | Date: 20/11/11
+* **Customers Remarks | Date: 20/11/11
