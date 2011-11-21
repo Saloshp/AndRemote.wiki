@@ -1,5 +1,5 @@
 Welcome to the AndRemote Wiki!
-<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
+<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo+Sky.png)</center>
 # AndRemote - The Vision
 ***
 Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
