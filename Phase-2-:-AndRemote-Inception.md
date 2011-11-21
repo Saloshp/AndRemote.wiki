@@ -1,4 +1,4 @@
-[<<Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
+[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
 Welcome to the AndRemote Inception!
 
 <center>![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
