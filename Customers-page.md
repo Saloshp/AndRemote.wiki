@@ -1,6 +1,6 @@
-[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)&amp;lt;br /&amp;gt;
+[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki
 Welcome to the AndRemote Customers Page!
-&amp;lt;center&amp;gt;![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)&amp;lt;/center&amp;gt;
+&amp;amp;lt;center&amp;amp;gt;![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)&amp;amp;lt;/center&amp;amp;gt;
 # AndRemote - Customers Page
 ## Our Customers:
 * Mr. Yuri Polonskiy
