@@ -1,5 +1,10 @@
+gfh<br />
+
+gh<br />
 
 
+ghfh<br />
+fgh<br />
 
 table{border:1px solid black}.
 {background:#bbb}. |_.הסיכון|_.רמת השפעתו אם יתרחש|_.רמת הסיכוי שיתרחש|_.צעדים להנמכתו|_.תוכנית חליפית|
