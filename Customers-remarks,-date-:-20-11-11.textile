@@ -10,5 +10,3 @@ table{border:1px solid black}.
 |3|Luziana Nachson|Project Prototype Sketch is poor. there for, more rich images and sketches are needed, so that the Project application will be more understood and clear.|"AndRemote SRS Version 1":https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf|Images will be added to specify the application content.|<center>V</center>|
 |4|Luziana Nachson|In the "Players" table the Player User is mentioned a few times instead of once.|"AndRemote SRS Version 1":https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf|Rementioned data will be truncated.|<center>V</center>|
 |5|Luziana Nachson|In the "Players" table, Players such as cellular company is missing.|"AndRemote SRS Version 1":https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf|Data will be added.|<center>V</center>|
-|||||||
-|||||||
