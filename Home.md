@@ -27,8 +27,8 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 ***
 * [AndRemote Proposal](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Proposal.pptx)
 * [AndRemote SOW (Version 1)](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.pdf)
-* AndRemote SOW (Version 2)
-* [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)<br />
+* [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)
+* AndRemote SRS (Version 2)
 
 ## AndRemote - Customers Page
 ***
