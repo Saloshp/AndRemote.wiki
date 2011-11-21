@@ -1,5 +1,5 @@
 [Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
-Welcome to the AndRemote Inception!
+Welcome to the AndRemote Customer Page!
 
 <center>![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo_big.jpg)</center>
 
