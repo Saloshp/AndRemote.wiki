@@ -14,3 +14,6 @@ Welcome to the AndRemote Customers Page!
 
 ## Customers Remarks:
 ## **[[Customers Remarks, Date : 20/11/11]]**
+
+##Action That has Been taken to minimize Risks:
+***
