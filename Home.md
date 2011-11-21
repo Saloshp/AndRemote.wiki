@@ -20,14 +20,14 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 * **[Phase 0 : AndRemote Proposal](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Proposal.pptx)**
 * **[Phase 1 : AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.pdf)**
 * **[[Phase 2 : AndRemote Inception]]**
-* **[Phase 3 : AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)**
+* **[Phase 3 : AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS1.pdf)**
 * **Phase 4 : AndRemote SDS**
 
 ## AndRemote - Project Documentation Map
 ***
 * [AndRemote Proposal](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Proposal.pptx)
 * [AndRemote SOW](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SOW.pdf)
-* [AndRemote SRS (Version 1)](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)
+* [AndRemote SRS (Version 1)](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS1.pdf)
 * AndRemote SRS (Version 2)
 
 ## AndRemote - Customers Page
