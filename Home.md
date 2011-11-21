@@ -2,17 +2,17 @@ Welcome to the AndRemote Wiki!
 <center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo+Sky.png)</center>
 # AndRemote - The Vision
 ***
-Have you ever rushed back home from work, Grumbling & angry, saying to yourself:
+Have you ever rushed back home from work, Grumbling &amp; angry, saying to yourself:
 
 * If I only had someone that will turn on the Boiler, so I will have hot water.
 * If I only had someone that will remind me to turn the Boiler off when I'm done, so I won't have to pay tremendous electricity bills.
-* If I only could heat or cool the house while I'm out, so I can crash home with guests and feel good exactly when we enter.
+* If I only could heat or cool the house while I&#39;m out, so I can crash home with guests and feel good exactly when we enter.
 * If I only had the option to turn on / off whatever I choose and to do it the smart way
 
-Yes, you can have it - AndRemote will grant you with all of the above, in a way that you can control & choose which
-Electrical device you want<br />
+Yes, you can have it - AndRemote will grant you with all of the above, in a way that you can control and choose which
+Electrical device you want <br />
 to turn on /off , and when you want to do it, so that you will never be unprepared in time again!
-### <center> ![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)</center>
+<center>![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)</center>
 
 
 # AndRemote - Project Stages
