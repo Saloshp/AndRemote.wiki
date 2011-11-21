@@ -15,25 +15,25 @@ Welcome to the AndRemote Inception!
 * We are committed to finish the project on time.
 * We are committed to work as a team, so each and every one of us will benefit from this project.
 * We will form a strong friendship between the team members.
-* Knowledge, Information &amp;amp;amp; Time spending will be Equally divided between the team members.
+* Knowledge, Information, Time spending will be Equally divided between the team members.
 * We are committed to enjoy creating the product, so we can express the best of our creative minds.
 
 ## Potential Customers
-* This product referring to every man and woman that would like to control their electrical devices at home in a way
-   that will save them time &amp;amp;amp; money and will give them the convenience &amp;amp;amp; comfort they wanted
+* This product refers to every man and woman that would like to control their electrical devices at home in a way
+  that will save them time, money and will give them the convenience and the comfort they have always wanted.
 
 ## Communication methods, Tools and Platforms
 * The team will communicate via Skype for synchronizing data between team members and solving developing issues.
 * The team will gather a meeting once a week for Assessment of situation, and plans for revising problems that occurred on the way.
 * Unofficial Meeting between team members will be done whenever one team member needs an assistance from another.
-* The team will develop on Android virtual machine platform 
-* Once a significant progress is achieved the program will be tested on a real android device
-* All tools &amp;amp;amp; information will be installed and updated to every team member equally so the work will be highly effective
+* The team will develop on Android virtual machine platform .
+* Once a significant progress is achieved the program will be tested on a real android device.
+* All tools and information will be installed and updated to every team member equally so the work will be highly effective.
 
 
 ## Developing method
-* The team as a single unit will work with &amp;amp;#39;Agile&amp;amp;#39; method of team developing
-* In the first  / second week the team will install all needed tools and will synchronize all details and information
+* The team as a single unit will work with Agile team developing method.
+* In the first / second week the team will install all needed tools and will synchronize all details and information
 * During the first two weeks the team will gather any piece of information and knowledge that is relevant for the success of the project
 
 ## Technical solutions
@@ -44,7 +44,7 @@ Welcome to the AndRemote Inception!
 * **JavaScript for android**
 * **Adobe Flash Builder for android**
 * **C++**
-* **Android API &amp;amp;#39;s**
+* **Android API**
 
 ###**Main Components**
 * Security - secure access for activating / deactivating electrical devices
@@ -56,38 +56,37 @@ Welcome to the AndRemote Inception!
 ### **The Application:**
 ***
 ![Project_AndRemote](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Flow%20chart.png)
-&amp;amp;lt;br /&amp;amp;gt;
-**Entering the application will display a menu of options:**&amp;amp;lt;br /&amp;amp;gt;
-
-**Launch Remote Device:**&amp;amp;lt;br /&amp;amp;gt;
-Select Device:&amp;amp;lt;br /&amp;amp;gt;
+<br />
+**Entering the application will display a menu of options:**
+**Launch Remote Device:** <br />
+Select Device:
 
 * Device #1  - Send On / Off signal (Sending signal to a device is password protected).
 * Device #2  - Send On / Off signal (Sending signal to a device is password protected).
 
-**Launch Profile:**&amp;amp;lt;br /&amp;amp;gt;
-Select Profile to launch:&amp;amp;lt;br /&amp;amp;gt;
+**Launch Profile:** <br />
+Select Profile to launch: <br />
 
 * Profile #1 - Profile contains one or multiple devices to remote (Password Protected).
 * Profile #2 - Profile contains one or multiple devices to remote (Password Protected).
 
-**Add Device:**&amp;amp;lt;br /&amp;amp;gt;
+**Add Device:**<br />
 
 * Adding device menu (contains Delete device).
 
-**Add Profile**&amp;amp;lt;br /&amp;amp;gt;
+**Add Profile** <br />
 
 * Adding profile menu (contains Delete profile).
 
-## Evaluation &amp;amp;amp; Plans
+## Evaluation and Plans
 * Gathering all tools and needed information for the project
 * Performing costumer research simultaneously for product improvement
 * Designing an Agile working cycle
-* Every cycle will include massive developing &amp;amp;amp; learning
+* Every cycle will include massive developing and learning
 * In the end of every cycle, problems will be raised and solved, and Reassessments will be made (Analyzing situation)
-* Analyzing &amp;amp;amp; checking if the product answers all user needs. 
+* Analyzing and checking if the product answers all user needs. 
 * Starting another Agile cycle !
-* Completing the project on time, for QA &amp;amp;amp; QC testing.
+* Completing the project on time, for QA and QC testing.
 
 ## Risk Management
 ### **Risks**
@@ -97,7 +96,7 @@ Select Profile to launch:&amp;amp;lt;br /&amp;amp;gt;
 * Missing Non-Functional Requirements
 
 ### **Dealing with risks**
-* Team members will work rapidly, and will free the amount of time needed for finishing he project
-* Every team member will know exactly what he need to do &amp;amp;amp; he will have every relevant information for working effectively
-* Data and information will be gathered and sorted by all team members efficiently and effectively
-* Collecting market and user opinions + investigating for Non-Functional Requirements
+* Team members will work rapidly, and will free the amount of time needed for finishing he project.
+* Every team member will know exactly what he need to do and he will have every relevant information for working effectively.
+* Data and information will be gathered and sorted by all team members efficiently and effectively.
+* Collecting market and user opinions + investigating for Non-Functional Requirements.
