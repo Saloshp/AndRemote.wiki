@@ -10,7 +10,7 @@ Welcome to the AndRemote Customers Page!
 * Mrs. Tzlelponit Itzhak
 
 ## Customers Representative:
-* [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
+* Mr. Shay Levy
 
 ## Customers Remarks:
 ## **[[Customers Remarks, Date : 20/11/11]]**
