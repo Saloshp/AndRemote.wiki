@@ -3,8 +3,9 @@
 **Customers Remark Table**
 
 table{border:1px solid black}.
-{background:#bbb}.|_.#|_.Customer|_.Remark Content|_.Related Documents|
-||||"AndRemote SRS Version 1":https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf|
-|||||
-|||||
-|||||
+{background:#bbb}.|_.#|_.Customer|_.Remark Content|_.Related Documents|_.Actions to be made|
+
+||||"AndRemote SRS Version 1":https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf||
+||||||
+||||||
+||||||
