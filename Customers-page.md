@@ -20,4 +20,4 @@ Welcome to the AndRemote Customer Page!
 
 ##Action That has Been taken to minimize Risks:
 ***
-* **[Team Effort 1 | Date:20/11/11](https://github.com/downloads/Saloshp/AndRemote/Tech%20Experience%20+%20Infrastructure%20+%)**
+* **[Team Effort 1 | Date:20/11/11](http://cloud.github.com/downloads/Saloshp/AndRemote/Tech%20Experience%20%2B%20Infrastructure%20%2B%20Performences.pdf)**
