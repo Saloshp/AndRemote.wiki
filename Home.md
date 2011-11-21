@@ -30,8 +30,9 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 * AndRemote SOW (Version 2)
 * [AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS.pdf)<br />
 
-## [[AndRemote - Customers Page]]
+## AndRemote - Customers Page
 ***
+* **[[Customers Page]]**
 ## AndRemote - Project Miscellaneous
 ***
 * **[[Team Progress]]**
