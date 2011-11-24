@@ -1,6 +1,5 @@
-
-# SDS Main Targets:
-
+## SDS Main Targets:
+***
 General Target:
 The main target of the SDS documentation is to focus the team members on the software structure and on launching initial develop procedures  
 in a way that the project and its components will be observed and ready to transform from an idea to a real product.
