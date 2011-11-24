@@ -12,9 +12,9 @@ Giving the team members the ability to launch a good and effective start while t
 * Listing initial developing acts.
 * Providing prioritized task table that splits tasks equally between the team members
 * UML diagrams such as:
-	* 1 Class Diagram
-	* 1 Deployment Diagram
-	* 2 Sequence Diagrams 
+		* 1 Class Diagram
+		* 1 Deployment Diagram
+		* 2 Sequence Diagrams 
 
 Responding to customer needs and demands:
 * Software Testing will be parallel to customer needs, for providing maximum responsiveness
