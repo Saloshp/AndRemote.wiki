@@ -5,7 +5,7 @@ Welcome to AndRemote SDS Document!
 
 ###General Target:</br>
 The main target of the SDS documentation is to focus the team on the software structure and on initial developing procedures, in a way that the project and its components will be thoroughly observed and prepared to be transformed from an idea to a real product.
-Giving the team members the ability to launch a good and effective start while taking in concern costumers demands.
+Giving the team members the ability to launch a good and effective start while taking in concern costumers demands & requirements.
 
 Preparing project for implementation:
 
