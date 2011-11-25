@@ -12,14 +12,14 @@ Giving the team members the ability to launch a good and effective start while t
 * Listing initial developing acts.
 * Providing prioritized task table that splits tasks equally between the team members
 * UML diagrams such as:
-	* 1 Class Diagram
-	* 1 Deployment Diagram
-	* 2 Sequence Diagrams 
+	* 1 Class Diagram.
+	* 1 Deployment Diagram.
+	* 2 Sequence Diagrams.
 
 ###Responding to customer requirements:
 * Software Testing will be parallel to customer needs, for providing maximum responsiveness
 to customer demands.
-* The software will be testable and flexible for changing, due to the unique software design that was shown in UML diagrams
+* The software will be testable and flexible for changing, due to the unique software design that was shown in UML diagrams.
 
 ###Test Readiness:
 * Testing program and documentation purpose is preventing major bugs and defects in the beginning of the project.
