@@ -28,7 +28,6 @@ efficiently,<br/> causing minimum errors.
 ## [[UML Diagrams]]
 ***
 
-## [[Testing and Documentation Plans]]
+## Testing and Documentation Plans
 ***
-
 ###Testing Plans:
