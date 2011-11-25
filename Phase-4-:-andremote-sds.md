@@ -24,3 +24,6 @@ to customer demands.
 * Testing program and documentation purpose is preventing major bugs and defects in the beginning of the project.
 * Integration methods will be used for combining code segments (that was designed by a few team members) in to one piece,
 efficiently,<br/> causing minimum errors.
+
+## [[UML Diagrams:]]
+***
