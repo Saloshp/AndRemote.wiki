@@ -10,7 +10,7 @@ Giving the team members the ability to launch a good and effective start while t
 ###Preparing project for implementation:
 * Providing infrastructure from initial develop procedures.
 * Listing initial developing acts.
-* Providing prioritized task table that splits tasks equally between the team members
+* Providing prioritized task table that splits tasks equally between the team members.
 * UML diagrams such as:
 	* 1 Class Diagram.
 	* 1 Deployment Diagram.
