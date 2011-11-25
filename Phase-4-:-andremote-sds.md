@@ -22,5 +22,5 @@ to customer demands.
 * The software will be testable and flexible for changing, due to the unique software design that was shown in UML diagrams
 
 ###Test Readiness:
-* Testing program and documentation will be take place for preventing major bugs and defects in the beginning of the project
-* Integration methods will be used for integrating and combining code segments in an effective way, causing minimum errors.
+* Testing program and documentation purpose is preventing major bugs and defects in the beginning of the project.
+* Integration methods will be used for combining code segments (that was designed by a few team members) in an effective way, causing minimum errors.
