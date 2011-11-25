@@ -16,7 +16,7 @@ Giving the team members the ability to launch a good and effective start while t
 	* 1 Deployment Diagram
 	* 2 Sequence Diagrams 
 
-Responding to customer needs and demands:
+###Responding to customer needs and demands:
 * Software Testing will be parallel to customer needs, for providing maximum responsiveness
 to customer demands.
 
