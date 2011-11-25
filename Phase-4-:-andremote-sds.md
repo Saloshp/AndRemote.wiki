@@ -25,5 +25,5 @@ to customer demands.
 * Integration methods will be used for combining code segments (that was designed by a few team members) in to one piece,
 efficiently,<br/> causing minimum errors.
 
-## [[UML Diagrams:]]
+## [[UML Diagrams]]
 ***
