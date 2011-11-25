@@ -23,4 +23,5 @@ to customer demands.
 
 ###Test Readiness:
 * Testing program and documentation purpose is preventing major bugs and defects in the beginning of the project.
-* Integration methods will be used for combining code segments (that was designed by a few team members) in an effective way, causing minimum errors.
+* Integration methods will be used for combining code segments (that was designed by a few team members) in to one piece,
+in an effective way, causing minimum errors.
