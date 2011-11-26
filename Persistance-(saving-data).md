@@ -1,0 +1,34 @@
+Data has the most valuated priority in the project, there for the team members will follow procedures for saving, backing up, securing and transferring data from team member to team member, or from machine to machine.
+
+Developing (Before Integration):
+Each team member will save source files as *.java files before compilation.
+Each team member will save source files as *.jar files after compilation.
+
+Integrating Data:
+Merging code will be done by one team member that will be in charge for integrating the open source project in to one piece, creating:
+*.jar Project files
+*.xml files
+*.css design templates
+*.http webpage files
+*.php script files
+Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.
+Database files will contain: information about 
+Per User:
+-	Username
+-	Password
+-	User ID
+-	Controllers installed
+Per Controller:
+-	ID
+-	Info (Length, Height, Width)
+-	On Word
+-	Off Word
+Transferring files:
+When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:
+Ar-[date]-[build]-[developer name].rar
+Documentation:
+Documentation about the project, such as
+ usr_guide.txt – user guide
+ dev_guide.txt -developer guide
+Other project documentation will be published in the AndRemote github Page / Wiki Page.
+
