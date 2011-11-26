@@ -36,7 +36,7 @@ Database files will contain information about:<br />
 * On Word (Binary word SMS controller)
 * Off Word (Binary word SMS controller)
 
-Database Files : *.xml, *.frm, *.MYD, *.MYI
+Database Files : *.xml, *.frm, *.MYD, *.MYI files
 
 ##Transferring files:
 When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:<br /><br />
