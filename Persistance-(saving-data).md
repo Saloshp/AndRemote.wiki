@@ -4,11 +4,11 @@ Welcome to AndRemote Persistence!<br/>
 ##Introduction / Moto:
 Data has the most valuated priority in the project, there for the team members will follow procedures for saving, backing up, securing and transferring data from team member to team member, or from machine to machine.
 
-##Developing (Before Integration):
+##Developing Stage (Before Integration):
 * Each team member will save source files as *.java files before compilation.
 * Each team member will save source files as *.jar files after compilation.
 
-##Integrating Data:
+##Integrating Data Stage:
 Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br /><br />
 **Creating:**<br />
 	*.jar Project files.<br />
