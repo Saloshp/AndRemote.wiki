@@ -44,6 +44,7 @@ Documentation about the project, such as:<br /><br />
 
 * usr_guide.txt – user guide
 * dev_guide.txt -developer guide
-<br />
+<br /><br />
+
 Other project documentation will be published in the AndRemote github Page / Wiki Page.
 
