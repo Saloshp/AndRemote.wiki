@@ -11,25 +11,27 @@ Data has the most valuated priority in the project, there for the team members w
 ##Integrating Data:
 Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br /><br />
 **Creating:**<br />
-*.jar Project files.<br />
-*.xml files.<br />
-*.css design templates.<br />
-*.http webpage files.<br />
-*.php script files.<br />
+	*.jar Project files.<br />
+	*.xml files.<br />
+	*.css design templates.<br />
+	*.http webpage files.<br />
+	*.php script files.<br />
 <br />
 ##DataBase Files:
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.<br />
-Database files will contain information about:
-Per User:
--	Username
--	Password
--	User ID
--	Controllers installed
-Per Controller:
--	ID
--	Info (Length, Height, Width)
--	On Word
--	Off Word
+Database files will contain information about:<br />
+
+**Per User:**
+* Username
+* Password
+* User ID
+* Controllers installed
+**Per Controller:**
+* Controller ID number.
+* Info (Length, Height, Width)
+* On Word (Binary word SMS controller)
+* Off Word (Binary word SMS controller)
+	
 Transferring files:
 When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:
 Ar-[date]-[build]-[developer name].rar
