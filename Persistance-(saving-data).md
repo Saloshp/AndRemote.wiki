@@ -9,7 +9,7 @@ Data has the most valuated priority in the project, there for the team members w
 * Each team member will save source files as *.jar files after compilation.
 
 ##Integrating Data:
-Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br />
+Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br /><br />
 **Creating:**<br />
 *.jar Project files.<br />
 *.xml files.<br />
