@@ -7,7 +7,7 @@ Welcome to AndRemote Persistence!<br/>
 **Description:**<br />
 Remote user updates his AndRemote application , receiving new data about new controllers information , from the distant server.
 <br /><br />
-**Flow:**<br />
+**Flow:**
 
 * Remote user enters his user name and password for accessing the server (for update purposes).
 * Security Class of the application communicates with the server trying to confirm login.
