@@ -12,11 +12,11 @@ Data has the most valuated priority in the project, there for the team members w
 ##Integrating Data Stage:
 Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br /><br />
 **Creating:**<br />
-	*.jar - Project files.<br />
-	*.xml - Data files.<br />
-	*.css - Pattern design files.<br />
-	*.http - Webpage files.<br />
-	*.php  - Script files.<br />
+*.jar - Project files.<br />
+*.xml - Data files.<br />
+*.css - Pattern design files.<br />
+*.http - Webpage files.<br />
+*.php  - Script files.<br />
 <br />
 ##Database Files:
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.<br />
@@ -35,7 +35,9 @@ Database files will contain information about:<br />
 * Info (Length, Height, Width)
 * On Word (Binary word SMS controller)
 * Off Word (Binary word SMS controller)
-	
+
+Database Files : *.xml, *.frm, *.MYD, *.MYI
+
 ##Transferring files:
 When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:<br /><br />
 
