@@ -46,5 +46,5 @@ Documentation about the project, such as:<br /><br />
 * dev_guide.txt -developer guide
 <br /><br />
 
-Other project documentation will be published in the AndRemote github Page / Wiki Page.
+Other project documentation files will be published in the AndRemote github Page / Wiki Page.
 
