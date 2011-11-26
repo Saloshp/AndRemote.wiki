@@ -4,4 +4,4 @@ Welcome to AndRemote Persistence!<br/>
 [Back To Diagrams Page](https://github.com/Saloshp/AndRemote/wiki/Uml-diagrams)<br />
 
 ##AndRemote Deployment UML Diagram:
-![Deployment Diagram](https://github.com/downloads/Saloshp/AndRemote/Deployment_Diagram.jpg)
+![Deployment Diagram](https://github.com/downloads/Saloshp/AndRemote/Class_Diagram.jpg)
