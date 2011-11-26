@@ -17,7 +17,7 @@ Merging code will be done by one team member, that will be in charge of integrat
 	*.http webpage files.<br />
 	*.php script files.<br />
 <br />
-##DataBase Files:
+##Database Files:
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.<br />
 Database files will contain information about:<br />
 
@@ -35,7 +35,7 @@ Database files will contain information about:<br />
 * On Word (Binary word SMS controller)
 * Off Word (Binary word SMS controller)
 	
-Transferring files:
+##Transferring files:
 When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:
 Ar-[date]-[build]-[developer name].rar
 Documentation:
