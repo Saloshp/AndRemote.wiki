@@ -1,6 +1,7 @@
 Welcome to AndRemote Persistence!<br/>
 [Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
-## Persistance (saving data)
+# Persistance (saving data)
+***
 
 Data has the most valuated priority in the project, there for the team members will follow procedures for saving, backing up, securing and transferring data from team member to team member, or from machine to machine.
 
