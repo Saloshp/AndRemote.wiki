@@ -4,12 +4,10 @@ Welcome to AndRemote Persistence!<br/>
 [Back To Diagrams Page](https://github.com/Saloshp/AndRemote/wiki/Uml-diagrams)<br />
 
 ##AndRemote Sqeuence Diagram (#2) UML Diagram:
-Sequence Diagram #2 shows the following procedure:
-
-Description:
+**Description:**<br />
 Remote user updates his AndRemote application , receiving new data about new controllers information , from the distant server.
-
-Flow:
+<br />
+**Flow:**<br />
 Remote user enters his user name and password for accessing the server (for update purposes).
 Security Class of the application communicates with the server trying to confirm login.
 Access Granted if everything is OK.
