@@ -21,12 +21,15 @@ Merging code will be done by one team member, that will be in charge of integrat
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.<br />
 Database files will contain information about:<br />
 
-**Per User:**
+**Per User:**<br />
+
 * Username
 * Password
 * User ID
-* Controllers installed
-**Per Controller:**
+* Controllers installed<br />
+
+**Per Controller:**<br />
+
 * Controller ID number.
 * Info (Length, Height, Width)
 * On Word (Binary word SMS controller)
