@@ -1,5 +1,6 @@
 Welcome to AndRemote Persistence!<br/>
 [Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
+[Back To Diagrams Page](https://github.com/Saloshp/AndRemote/wiki/Uml-diagrams)<br />
 [Back To SDS Page](https://github.com/Saloshp/AndRemote/wiki/Phase-4-%3A-andremote-sds)<br />
 
 ##AndRemote Deployment UML Diagram:
