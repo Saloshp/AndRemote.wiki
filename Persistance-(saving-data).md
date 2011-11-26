@@ -13,7 +13,7 @@ Merging code will be done by one team member, that will be in charge of integrat
 **Creating:**<br />
 	*.jar - Project files.<br />
 	*.xml - Data files.<br />
-	*.css - Design templates.<br />
+	*.css - Design pattern files.<br />
 	*.http - Webpage files.<br />
 	*.php  - Script files.<br />
 <br />
