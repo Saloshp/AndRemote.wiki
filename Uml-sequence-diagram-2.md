@@ -12,7 +12,7 @@ Remote user updates his AndRemote application , receiving new data about new con
 * Remote user enters his user name and password for accessing the server (for update purposes).
 * Security Class of the application communicates with the server trying to confirm login.
 * Access Granted, if everything is OK.
-* Update is allowed (Accessing  server for loading new data about new controllers info)
+* Update is allowed (Accessing  server for loading new data about new controllers info).
 * Access authorization is checked again.
 * Loading relevant data, if everything is OK.
 * Sending data to user.
