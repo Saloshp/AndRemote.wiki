@@ -9,4 +9,13 @@ Remote user updates his AndRemote application , receiving new data about new con
 <br /><br />
 **Flow:**
 
+* User enters password  for accessing the "device remote control" of the application.
+* AndRemote Security Class checks the user password.
+* Device Profile is launched, if everything is OK.
+* SignalTiming Object is created, asking the Android API for the current time.
+* Procedure sleeps until the next scheduled signal.
+* If it is time to execute and  dispatch the signal, the DeviceHandler will be executed.
+* The DeviceHandler of the specific device will send a signal to the electrical home device.
+* If Procedure was successfully transmitted, an OK message will be shown to the user.
+
 ![Sqeuence Diagram number 1](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram1.jpg)
