@@ -9,12 +9,12 @@ Data has the most valuated priority in the project, there for the team members w
 * Each team member will save source files as *.jar files after compilation.
 
 ##Integrating Data:
-Merging code will be done by one team member that will be in charge for integrating the open source project in to one piece, creating:
-*.jar Project files
-*.xml files
-*.css design templates
-*.http webpage files
-*.php script files
+Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece. Creating:
+*.jar Project files.
+*.xml files.
+*.css design templates.
+*.http webpage files.
+*.php script files.<br />
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.
 Database files will contain: information about 
 Per User:
