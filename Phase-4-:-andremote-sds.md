@@ -31,9 +31,9 @@ efficiently,<br/> causing minimum errors.
 ***
 ## [[Persistance (Saving Data)]]
 ***
-## Testing and Documentation Plans
+## [[Testing and Documentation Plans]]
 ***
-###T [[Testing Plans:]]
+### Testing Plans:
 * Responding to customer requirements.
 * Creating a consistent and methodic approach for testing complex components.
 * Providing Quality Assurance for preventing present and future errors.
