@@ -16,6 +16,6 @@ Remote user updates his AndRemote application , receiving new data about new con
 * Procedure sleeps until the next scheduled signal.
 * If it is time to execute and  dispatch the signal, the DeviceHandler will be executed.
 * The DeviceHandler of the specific device will send a signal to the electrical home device.
-* If Procedure was successfully transmitted, an OK message will be shown to the user.
+* If Procedure was successfully transmitted, the SignalTiming will wait to the next scheduled signal and an OK message will be shown to the user.
 
 ![Sqeuence Diagram number 1](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram1.jpg)
