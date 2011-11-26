@@ -36,11 +36,13 @@ Database files will contain information about:<br />
 * Off Word (Binary word SMS controller)
 	
 ##Transferring files:
-When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:<br />
-Ar-[date]-[build]-[developer name].rar
+When files will need to be transferred via the netor DiskOnKey device, they will be compressed with 128 bit password using WinRAR 3.9, creating the file in the next format:<br /><br />
+
+**Ar-[date]-[build]-[developer name].rar**
 ##Documentation:
-Documentation about the project, such as:<br />
- usr_guide.txt – user guide
- dev_guide.txt -developer guide
+Documentation about the project, such as:<br /><br />
+
+* usr_guide.txt – user guide
+* dev_guide.txt -developer guide
 Other project documentation will be published in the AndRemote github Page / Wiki Page.
 
