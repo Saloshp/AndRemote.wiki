@@ -11,11 +11,11 @@ Data has the most valuated priority in the project, there for the team members w
 ##Integrating Data Stage:
 Merging code will be done by one team member, that will be in charge of integrating the open source project in to one piece.<br /><br />
 **Creating:**<br />
-	*.jar Project files.<br />
-	*.xml files.<br />
-	*.css design templates.<br />
-	*.http webpage files.<br />
-	*.php script files.<br />
+	*.jar - Project files.<br />
+	*.xml - Data files.<br />
+	*.css - Design templates.<br />
+	*.http - Webpage files.<br />
+	*.php  - Script files.<br />
 <br />
 ##Database Files:
 Joomla CMS files will be stored on a free Hosting web server based on Linux fedora server.<br />
