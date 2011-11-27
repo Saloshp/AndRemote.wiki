@@ -5,4 +5,4 @@ Welcome to AndRemote Risk Managment Page!<br/>
 ##AndRemote Risk Managment Table:
 ***
 
-![Risk Managment Verion 1](https://github.com/downloads/Saloshp/AndRemote/Risk_Managment_ver1.jpg)
+![Risk Managment Table Verion 1](https://github.com/downloads/Saloshp/AndRemote/Risk_Managment_ver1.jpg)
