@@ -6,7 +6,7 @@ Welcome to AndRemote Documentation Page!<br/>
 ***
 **AndRemote will provide in the close future documentations that will include:** <br />
 
-* **AndRemote User Guide:** will elaborate the ways of using the smart-phone application. The user guide will guide the user step by step through the installation of the application, and will teach him to use everything AndRemote has to offer
+* **AndRemote User Guide:** Will elaborate the ways of using the smart-phone application. The user guide will guide the user step by step through the installation of the application, and will teach him to use everything AndRemote has to offer
 (for everyone to clearly understand).
 
 * **And Remote Programmer Guide:**
