@@ -7,3 +7,6 @@ Welcome to AndRemote Testing and documentation plans!<br/>
 * Creating a consistent and methodic approach for testing complex components.
 * Providing Quality Assurance for preventing present and future errors.
 * Providing an easy and flexible method for tracking the system development stage.
+
+##AndRemote Testing Table:
+![AndRemote Test Table](https://github.com/downloads/Saloshp/AndRemote/Test_Table_ver1.jpg)
