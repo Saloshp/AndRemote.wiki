@@ -18,4 +18,4 @@ Remote user updates his AndRemote application , receiving new data about new con
 * Sending data to user.
 <br /><br />
 
-![Sqeuence Diagram number 2](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram2.jpg)
+![Sqeuence Diagram Number 2 Version 2](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram2_ver2.jpg)
