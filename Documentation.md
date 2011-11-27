@@ -11,4 +11,4 @@ Welcome to AndRemote Documentation Page!<br/>
 
 * **And Remote Programmer Guide:**
 Will include basic documentations about the source code and elaborated documentation about files and classes.
-(Due to Reuven Yagel and Luiza Nachshon approval, AndRemotewill consider to right documentation about the open source code (die to internet code privacy).
+(Due to Reuven Yagel and Luiza Nachshon approval, AndRemote will not publish open source code files at this time, AndRemote will consider to write documentation about the open source code in the future (due to internet code privacy).
