@@ -6,7 +6,7 @@ Welcome to AndRemote Risk Managment Page!<br/>
 ***
 ###AndRemote Main Risk:
 AndRemote Main Risk is delivering the complete project in one piece, before deadline is reached.
-###What is causing that risk to grow:
+###What causing the Main Risk to grow:
 * The team will and desire is to bring the project to perfection without errors and bugs, facts that  can cause slowdown.
 * SMS controller costs beyond team expectations and budget.
 
