@@ -18,4 +18,4 @@ Remote user updates his AndRemote application , receiving new data about new con
 * The DeviceHandler of the specific device will send a signal to the electrical home device.
 * If Procedure was successfully transmitted, the SignalTiming will wait to the next scheduled signal and an OK message will be shown to the user.
 
-![Sqeuence Diagram number 1](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram1.jpg)
+![Sqeuence Diagram Number 1 Version 2](https://github.com/downloads/Saloshp/AndRemote/Sequence_Diagram1_ver2.jpg)
