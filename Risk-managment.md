@@ -1,0 +1,1 @@
+![dd](https://github.com/downloads/Saloshp/AndRemote/Risk_Managment_ver1.jpg)
