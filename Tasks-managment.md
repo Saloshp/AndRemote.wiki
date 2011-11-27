@@ -4,4 +4,4 @@ Welcome to AndRemote Task Managment Page!<br/>
 [Back To Tasks & Risks Page](https://github.com/Saloshp/AndRemote/wiki/Tasks-and-risks)
 
 ##AndRemote Task Table:
-![Task Managment Table ver1](https://github.com/downloads/Saloshp/AndRemote/Task_Table_ver1.jpg)
+![Task Managment Table ver1](https://github.com/downloads/Saloshp/AndRemote/Task_Managment_ver1.jpg)
