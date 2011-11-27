@@ -12,7 +12,8 @@ AndRemote Main Risk is delivering the complete project in one piece, before dead
 * SMS controller cost is beyond team expectations and budget.
 
 ###Ways to minimize Main Risk:
-* The team will deliver the project in one piece even if GUI interfaces will have the lack of graphic perfection. Adding that the team will put a lot of effort making their programming skills and approach efficient and most productive
+* The team will deliver the project in one piece even if GUI interfaces will have a lack of graphic perfection.
+Adding that the team will put a lot of effort, making their programming skills and approach efficient and most productive.
 * The team will search for the Sms controller device in the most reasonable price considering time limits.
 
 ##AndRemote Risk Managment Table:
