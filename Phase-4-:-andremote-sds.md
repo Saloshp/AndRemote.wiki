@@ -1,7 +1,7 @@
 Welcome to AndRemote SDS Document!<br/>
 [Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
 <center>![SDS Headline](https://github.com/downloads/Saloshp/AndRemote/SDS%20Document.png)</center>
-<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20Logo+Sky.png)</center>
+<center>![Project](https://github.com/downloads/Saloshp/AndRemote/AndRemote_Logo_and_Sky_ver3.png)</center>
 ## SDS Main Targets:
 ***
 ###General Target:
