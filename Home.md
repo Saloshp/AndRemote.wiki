@@ -39,5 +39,3 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 ## AndRemote - Project Miscellaneous
 ***
 * **[[Team Progress]]**
-
-<span style="color: #00ff00;">change</span>
