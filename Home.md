@@ -23,6 +23,7 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 * **[[Phase 2 : AndRemote Inception]]**
 * **[Phase 3 : AndRemote SRS](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20SRS2.pdf)**
 * **[[Phase 4 : AndRemote SDS]]**
+* AndRemote Link To Risk Managment
 
 ## AndRemote - Project Documentation Map
 ***
@@ -38,4 +39,3 @@ to turn on /off , and when you want to do it, so that you will never be unprepar
 ## AndRemote - Project Miscellaneous
 ***
 * **[[Team Progress]]**
-* **[[Meetings]]**
