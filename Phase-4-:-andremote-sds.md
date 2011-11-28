@@ -39,3 +39,4 @@ efficiently,<br/> causing minimum errors.
 ***
 ## [[Documentation]]
 ***
+[Back To Home Page](https://github.com/Saloshp/AndRemote/wiki)<br />
