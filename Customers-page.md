@@ -16,7 +16,7 @@ Welcome to the AndRemote Customer Page!
 
 ## Customers Remarks:
 ### **[[Customers Remarks, Date : 20/11/11]]**
-### [SDS Customer Survey, Date: 29/11/11](https://github.com/downloads/Saloshp/AndRemote/SDS_Survey_on_AndRemote_Company,_by_Shay_Levy)
+### [SDS Customer Survey, Date: 29/11/11](https://github.com/downloads/Saloshp/AndRemote/SDS_Survey_on_AndRemote_Company,_by_Shay_Levy.pdf)
 
 ##Action That has Been taken to minimize Risks:
 ***
