@@ -18,5 +18,3 @@ Adding that the team will put a lot of effort, making their programming skills a
 
 ##AndRemote Risk Managment Table:
 ![Risk Managment Table Verion 2](https://github.com/downloads/Saloshp/AndRemote/Risk_Managment_ver2.jpg)
-
-<font color="green">This is green!</font>
