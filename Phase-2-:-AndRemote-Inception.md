@@ -5,7 +5,6 @@ Welcome to the AndRemote Inception!
 <center>![AndRemote - Slogen](https://github.com/downloads/Saloshp/AndRemote/AndRemote%20-%20Slogen2.png)</center>
 
 ## Project Team Members
-* [Mr. Salo Shpigelman](http://www.facebook.com/salo.shp)
 * Mr. Guy Levy
 * Mr. Amir Binyamin
 
